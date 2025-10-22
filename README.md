@@ -1,4 +1,4 @@
-# Frameworkless SPA Store
+# Frameworkless SPA Classic
 
 The project demonstrates how to use Vanilla JS/TypeScript to build classic SPA application.
 
